@@ -153,6 +153,20 @@ The opportunity is not merely to increase sales. It is to make the regional cust
 Olist Brazilian E-Commerce Public Dataset  
 [Kaggle – Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
+
+##Dashboard
+
+## Dashboard Preview
+
+### 1. Market Overview
+![Market Overview](screenshots/market_overview.png)
+
+### 2. Logistics & Delivery
+![Logistics and Delivery](screenshots/logistics_delivery.png)
+
+### 3. Business Opportunities
+![Business Opportunities](screenshots/business_opportunities.png)
+
 ## Author
 
 **Aditya Prasad Khadanga**  
